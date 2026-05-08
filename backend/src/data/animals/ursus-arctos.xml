@@ -1,0 +1,30 @@
+<animal id="ursus-arctos">
+  <scientificName>Ursus arctos</scientificName>
+
+  <commonNames>
+    <name lang="es">Oso pardo</name>
+    <name lang="en">Brown Bear</name>
+  </commonNames>
+
+  <group>Mamífero</group>
+
+  <habitat>Bosques y montañas de Europa, Asia y América.</habitat>
+
+  <conservationStatus code="LC">
+    Preocupación Menor
+  </conservationStatus>
+
+  <diet>Omnívoro</diet>
+
+  <description>
+    El oso pardo es un mamífero grande y fuerte con grueso pelaje.
+  </description>
+
+  <childFriendlyDescription>
+    Los osos pueden pescar salmones y dormir mucho durante el invierno.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/ursus-arctos.png
+  </imageUrl>
+</animal>

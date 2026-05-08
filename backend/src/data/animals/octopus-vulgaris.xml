@@ -1,0 +1,30 @@
+<animal id="octopus-vulgaris">
+  <scientificName>Octopus vulgaris</scientificName>
+
+  <commonNames>
+    <name lang="es">Pulpo común</name>
+    <name lang="en">Common Octopus</name>
+  </commonNames>
+
+  <group>Molusco</group>
+
+  <habitat>Océanos templados y tropicales.</habitat>
+
+  <conservationStatus code="LC">
+    Preocupación Menor
+  </conservationStatus>
+
+  <diet>Carnívoro</diet>
+
+  <description>
+    El pulpo común es muy inteligente y puede cambiar de color.
+  </description>
+
+  <childFriendlyDescription>
+    Los pulpos tienen ocho brazos y pueden esconderse muy bien.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/octopus-vulgaris.png
+  </imageUrl>
+</animal>

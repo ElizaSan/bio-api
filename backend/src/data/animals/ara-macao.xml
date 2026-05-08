@@ -1,0 +1,30 @@
+<animal id="ara-macao">
+  <scientificName>Ara macao</scientificName>
+
+  <commonNames>
+    <name lang="es">Guacamaya roja</name>
+    <name lang="en">Scarlet Macaw</name>
+  </commonNames>
+
+  <group>Ave</group>
+
+  <habitat>Selvas tropicales de América Central y del Sur.</habitat>
+
+  <conservationStatus code="LC">
+    Preocupación Menor
+  </conservationStatus>
+
+  <diet>Omnívoro</diet>
+
+  <description>
+    La guacamaya roja es un ave colorida con un fuerte pico curvo.
+  </description>
+
+  <childFriendlyDescription>
+    Las guacamayas son aves muy inteligentes y de colores brillantes.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/ara-macao.png
+  </imageUrl>
+</animal>

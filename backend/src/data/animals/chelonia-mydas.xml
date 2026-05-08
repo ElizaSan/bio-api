@@ -1,0 +1,30 @@
+<animal id="chelonia-mydas">
+  <scientificName>Chelonia mydas</scientificName>
+
+  <commonNames>
+    <name lang="es">Tortuga verde</name>
+    <name lang="en">Green Sea Turtle</name>
+  </commonNames>
+
+  <group>Reptil</group>
+
+  <habitat>Océanos tropicales y subtropicales.</habitat>
+
+  <conservationStatus code="EN">
+    En Peligro
+  </conservationStatus>
+
+  <diet>Herbívoro</diet>
+
+  <description>
+    La tortuga verde pasa gran parte de su vida en el océano.
+  </description>
+
+  <childFriendlyDescription>
+    Las tortugas marinas pueden viajar enormes distancias nadando.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/chelonia-mydas.png
+  </imageUrl>
+</animal>

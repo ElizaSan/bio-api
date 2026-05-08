@@ -1,0 +1,30 @@
+<animal id="panthera-leo">
+  <scientificName>Panthera leo</scientificName>
+
+  <commonNames>
+    <name lang="es">León</name>
+    <name lang="en">Lion</name>
+  </commonNames>
+
+  <group>Mamífero</group>
+
+  <habitat>Sabanas, pastizales y zonas abiertas de África.</habitat>
+
+  <conservationStatus code="VU">
+    Vulnerable
+  </conservationStatus>
+
+  <diet>Carnívoro</diet>
+
+  <description>
+    El león es un gran felino social que vive en manadas.
+  </description>
+
+  <childFriendlyDescription>
+    Los leones viven en grupos llamados manadas y son conocidos por su fuerte rugido.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/panthera-leo.png
+  </imageUrl>
+</animal>

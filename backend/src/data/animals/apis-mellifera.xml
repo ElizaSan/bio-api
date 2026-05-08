@@ -1,0 +1,30 @@
+<animal id="apis-mellifera">
+  <scientificName>Apis mellifera</scientificName>
+
+  <commonNames>
+    <name lang="es">Abeja de la miel</name>
+    <name lang="en">Honey Bee</name>
+  </commonNames>
+
+  <group>Insecto</group>
+
+  <habitat>Campos, jardines y bosques de muchas regiones del mundo.</habitat>
+
+  <conservationStatus code="NE">
+    No Evaluado
+  </conservationStatus>
+
+  <diet>Herbívoro</diet>
+
+  <description>
+    Las abejas producen miel y ayudan a polinizar plantas y flores.
+  </description>
+
+  <childFriendlyDescription>
+    Las abejas trabajan juntas en colmenas y fabrican miel.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/apis-mellifera.png
+  </imageUrl>
+</animal>

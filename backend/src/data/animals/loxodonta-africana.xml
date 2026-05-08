@@ -1,0 +1,30 @@
+<animal id="loxodonta-africana">
+  <scientificName>Loxodonta africana</scientificName>
+
+  <commonNames>
+    <name lang="es">Elefante africano</name>
+    <name lang="en">African Elephant</name>
+  </commonNames>
+
+  <group>Mamífero</group>
+
+  <habitat>Sabanas, bosques y pastizales de África.</habitat>
+
+  <conservationStatus code="EN">
+    En Peligro
+  </conservationStatus>
+
+  <diet>Herbívoro</diet>
+
+  <description>
+    El elefante africano es el animal terrestre más grande del mundo.
+  </description>
+
+  <childFriendlyDescription>
+    Los elefantes tienen una gran trompa y enormes orejas.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/loxodonta-africana.png
+  </imageUrl>
+</animal>

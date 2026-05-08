@@ -1,0 +1,30 @@
+<animal id="canis-lupus">
+  <scientificName>Canis lupus</scientificName>
+
+  <commonNames>
+    <name lang="es">Lobo gris</name>
+    <name lang="en">Gray Wolf</name>
+  </commonNames>
+
+  <group>Mamífero</group>
+
+  <habitat>Bosques, montañas y tundras del hemisferio norte.</habitat>
+
+  <conservationStatus code="LC">
+    Preocupación Menor
+  </conservationStatus>
+
+  <diet>Carnívoro</diet>
+
+  <description>
+    El lobo gris vive en manadas organizadas y es un excelente cazador.
+  </description>
+
+  <childFriendlyDescription>
+    Los lobos se comunican aullando y trabajan en equipo.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/canis-lupus.png
+  </imageUrl>
+</animal>

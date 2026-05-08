@@ -1,0 +1,30 @@
+<animal id="giraffa-camelopardalis">
+  <scientificName>Giraffa camelopardalis</scientificName>
+
+  <commonNames>
+    <name lang="es">Jirafa</name>
+    <name lang="en">Giraffe</name>
+  </commonNames>
+
+  <group>Mamífero</group>
+
+  <habitat>Sabanas y pastizales africanos.</habitat>
+
+  <conservationStatus code="VU">
+    Vulnerable
+  </conservationStatus>
+
+  <diet>Herbívoro</diet>
+
+  <description>
+    La jirafa es el animal terrestre más alto del planeta.
+  </description>
+
+  <childFriendlyDescription>
+    Las jirafas usan su largo cuello para alcanzar hojas altas.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/giraffa-camelopardalis.png
+  </imageUrl>
+</animal>

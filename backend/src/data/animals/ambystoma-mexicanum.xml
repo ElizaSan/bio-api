@@ -1,0 +1,30 @@
+<animal id="ambystoma-mexicanum">
+  <scientificName>Ambystoma mexicanum</scientificName>
+
+  <commonNames>
+    <name lang="es">Ajolote</name>
+    <name lang="en">Axolotl</name>
+  </commonNames>
+
+  <group>Anfibio</group>
+
+  <habitat>Lagos y canales de agua dulce en México.</habitat>
+
+  <conservationStatus code="CR">
+    En Peligro Crítico
+  </conservationStatus>
+
+  <diet>Carnívoro</diet>
+
+  <description>
+    El ajolote puede regenerar partes de su cuerpo.
+  </description>
+
+  <childFriendlyDescription>
+    El ajolote parece estar siempre sonriendo y vive bajo el agua.
+  </childFriendlyDescription>
+
+  <imageUrl>
+    /images/animals/ambystoma-mexicanum.png
+  </imageUrl>
+</animal>
