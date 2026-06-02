@@ -7,7 +7,6 @@ function HomePage() {
   const [search, setSearch] = useState('');
   const [group, setGroup] = useState('');
   const [status, setStatus] = useState('');
-
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
 
@@ -52,80 +51,107 @@ function HomePage() {
   }
 
   return (
-    <main>
-      <header className="hero">
-        <p className="eyebrow">API educativa de biodiversidad</p>
-        <h1>Enciclopedia de Animales</h1>
-        <p>
-          Explora animales, hábitats, nombres científicos y estados de conservación.
+    <main className="min-h-screen bg-slate-100 px-6 py-8 text-slate-900">
+      <section className="mx-auto max-w-7xl">
+        <header className="mb-8 rounded-3xl bg-gradient-to-br from-emerald-100 via-sky-100 to-white p-8 shadow-sm">
+          <p className="mb-3 text-sm font-bold uppercase tracking-widest text-emerald-700">
+            API educativa de biodiversidad
+          </p>
+
+          <h1 className="mb-3 text-4xl font-black tracking-tight md:text-5xl">
+            Enciclopedia de Animales
+          </h1>
+
+          <p className="max-w-3xl text-lg text-slate-600">
+            Explora animales, hábitats, nombres científicos, alimentación y estados de conservación.
+          </p>
+        </header>
+
+        <form
+          onSubmit={handleSubmit}
+          className="mb-6 grid gap-3 rounded-2xl bg-white p-4 shadow-sm md:grid-cols-[1fr_220px_220px_auto_auto]"
+        >
+          <input
+            type="text"
+            placeholder="Buscar animal..."
+            value={search}
+            onChange={(event) => setSearch(event.target.value)}
+            className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-emerald-500"
+          />
+
+          <select
+            value={group}
+            onChange={(event) => setGroup(event.target.value)}
+            className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-emerald-500"
+          >
+            <option value="">Todos los grupos</option>
+            <option value="Mamífero">Mamíferos</option>
+            <option value="Ave">Aves</option>
+            <option value="Reptil">Reptiles</option>
+            <option value="Anfibio">Anfibios</option>
+            <option value="Insecto">Insectos</option>
+            <option value="Molusco">Moluscos</option>
+          </select>
+
+          <select
+            value={status}
+            onChange={(event) => setStatus(event.target.value)}
+            className="rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-emerald-500"
+          >
+            <option value="">Todos los estados</option>
+            <option value="LC">Preocupación Menor</option>
+            <option value="VU">Vulnerable</option>
+            <option value="EN">En Peligro</option>
+            <option value="CR">En Peligro Crítico</option>
+            <option value="NE">No Evaluado</option>
+          </select>
+
+          <button
+            type="submit"
+            className="rounded-xl bg-slate-900 px-5 py-3 font-bold text-white hover:bg-slate-700"
+          >
+            Filtrar
+          </button>
+
+          <button
+            type="button"
+            onClick={handleClear}
+            className="rounded-xl bg-slate-200 px-5 py-3 font-bold text-slate-700 hover:bg-slate-300"
+          >
+            Limpiar
+          </button>
+        </form>
+
+        <p className="mb-5 font-bold text-slate-700">
+          Resultados: {animals.length}
         </p>
-      </header>
 
-      <form className="filters" onSubmit={handleSubmit}>
-        <input
-          type="text"
-          placeholder="Buscar animal..."
-          value={search}
-          onChange={(event) => setSearch(event.target.value)}
-        />
+        {loading && (
+          <div className="rounded-2xl bg-white p-6 shadow-sm">
+            Cargando animales...
+          </div>
+        )}
 
-        <select value={group} onChange={(event) => setGroup(event.target.value)}>
-          <option value="">Todos los grupos</option>
-          <option value="Mamífero">Mamíferos</option>
-          <option value="Ave">Aves</option>
-          <option value="Reptil">Reptiles</option>
-          <option value="Anfibio">Anfibios</option>
-          <option value="Insecto">Insectos</option>
-          <option value="Molusco">Moluscos</option>
-        </select>
+        {error && (
+          <div className="rounded-2xl border border-red-200 bg-red-50 p-6 font-bold text-red-700">
+            {error}
+          </div>
+        )}
 
-        <select value={status} onChange={(event) => setStatus(event.target.value)}>
-          <option value="">Todos los estados</option>
-          <option value="LC">Preocupación Menor</option>
-          <option value="VU">Vulnerable</option>
-          <option value="EN">En Peligro</option>
-          <option value="CR">En Peligro Crítico</option>
-          <option value="NE">No Evaluado</option>
-        </select>
+        {!loading && !error && animals.length === 0 && (
+          <div className="rounded-2xl bg-white p-6 shadow-sm">
+            No se encontraron animales con esos filtros.
+          </div>
+        )}
 
-        <button type="submit">Filtrar</button>
-        <button type="button" onClick={handleClear}>Limpiar</button>
-      </form>
-
-      <p className="results-count">
-        Resultados: {animals.length}
-      </p>
-
-      {loading && (
-        <p className="state-message">
-          Cargando animales...
-        </p>
-      )}
-
-      {error && (
-        <p className="error-message">
-          {error}
-        </p>
-      )}
-
-      {!loading && !error && animals.length === 0 && (
-        <p className="state-message">
-          No se encontraron animales con esos filtros.
-        </p>
-      )}
-
-      {!loading && !error && (
-        <section className="animals-grid">
-
-          {animals.map((animal) => (
-            <AnimalCard
-              key={animal.id}
-              animal={animal}
-            />
-          ))}
-
-        </section>
-      )}
+        {!loading && !error && (
+          <section className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {animals.map((animal) => (
+              <AnimalCard key={animal.id} animal={animal} />
+            ))}
+          </section>
+        )}
+      </section>
     </main>
   );
 }
